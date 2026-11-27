@@ -1,0 +1,70 @@
+[
+  {
+    "enabled": true,
+    "slug": "guides",
+    "pageType": "hub",
+    "navLabel": "Guides",
+    "title": "Roll Your Heroes Guides",
+    "description": "Every Roll Your Heroes guide on this site in one place: Roll Your Heroes Beginner Guide, Roll Your Heroes Expeditions, Roll Your Heroes Prestige, Roll Your…",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Index",
+      "heading": "Roll Your Heroes Guides",
+      "lead": "All 8 Roll Your Heroes guides pages, grouped in one list. Each link opens a dedicated page."
+    },
+    "sections": [
+      {
+        "id": "all-pages",
+        "heading": "All Roll Your Heroes Guides",
+        "intro": "Pick a topic below. New Roll Your Heroes pages in this section are added here as soon as they are published.",
+        "links": [
+          {
+            "label": "Roll Your Heroes Beginner Guide",
+            "slug": "beginner-guide",
+            "description": "Learn how to play Roll Your Heroes, from your first rolls and team setup to early upgrades. See what to do next and when to explore Prestige and Expeditions."
+          },
+          {
+            "label": "Roll Your Heroes Expeditions",
+            "slug": "expedition",
+            "description": "Learn how to access Expeditions in Roll Your Heroes, choose heroes and Traits, manage dispatches, and claim rewards. Check what to know before using a skip."
+          },
+          {
+            "label": "Roll Your Heroes Prestige",
+            "slug": "prestige",
+            "description": "See what Prestige resets in Roll Your Heroes, how team slots fit into progression, and what to check before you reset. Follow a step-by-step rebuild plan."
+          },
+          {
+            "label": "Roll Your Heroes Progression",
+            "slug": "progression",
+            "description": "Plan Roll Your Heroes progression with a roadmap for Fusion, Luck, Damage, Gold, Prestige, and Expeditions. See what to prioritize when your progress stalls."
+          },
+          {
+            "label": "Roll Your Heroes Secret Heroes",
+            "slug": "secrets",
+            "description": "Learn how to roll for Secret heroes in Roll Your Heroes, read rarity labels, and check Luck sources. See what to consider before fusing or assigning a copy."
+          },
+          {
+            "label": "Roll Your Heroes Upgrades",
+            "slug": "upgrade",
+            "description": "Compare Luck, Damage, and Gold upgrades in Roll Your Heroes. Choose what to buy first and plan your spending around Fusion, Prestige, and Expedition goals."
+          },
+          {
+            "label": "Roll Your Heroes Hero Fusion",
+            "slug": "hero-fusion",
+            "description": "Learn how hero Fusion affects stars in Roll Your Heroes, what is known about eligible heroes, and what to check before fusing. See when Fusion fits your plan."
+          },
+          {
+            "label": "Roll Your Heroes Luck Upgrades",
+            "slug": "luck-upgrade",
+            "description": "Compare free and paid Luck sources in Roll Your Heroes, from the upgrade track and Roblox group bonus to gamepasses. Learn how to verify boosts before rolling."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "screenshots": [],
+    "relatedSlugs": [],
+    "lastReviewed": "2026-11-27"
+  }
+]

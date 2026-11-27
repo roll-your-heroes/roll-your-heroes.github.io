@@ -1,0 +1,236 @@
+{
+  "enabled": true,
+  "slug": "",
+  "pageType": "home",
+  "title": "Roll Your Heroes Roblox Guide (2026): How to Start",
+  "description": "Find the official Roblox listing for Roll Your Heroes, learn how to start playing, and browse guides to codes, hero rankings, upgrades, and recent updates.",
+  "navVisible": true,
+  "hero": {
+    "eyebrow": "Roll Your Heroes Wiki & Guide",
+    "heading": "Roll Your Heroes Roblox Wiki and Starter Guide",
+    "lead": "Open the official Roll Your Heroes listing on Roblox to play Hayworks’ experience. Check that the creator shown on the page is Hayworks before launching it from Roblox. If you’re starting out, your first goal is to roll heroes, put together a team, and see how it fares as you clear stages. Later, prestige is the mechanic to look at if you want more room on your team. The steps and comparison table below show what to do first and which features affect hero stars, stats, or team size.",
+    "supportingText": "",
+    "primaryLink": {
+      "label": "Open Codes",
+      "slug": "codes"
+    },
+    "secondaryLink": {
+      "label": "Open official game page",
+      "url": "https://www.roblox.com/games/116401445503772"
+    }
+  },
+  "sections": [
+    {
+      "id": "official-roblox-listing-open-the-game-by-hayworks",
+      "heading": "Official Roblox Listing: Open the Game by Hayworks",
+      "intro": "Go directly to the Roll Your Heroes game page: https://www.roblox.com/games/116401445503772",
+      "paragraphs": [
+        "If you got there through Roblox search or a link someone shared, match both the title and the creator before pressing Play. The title should read Roll Your Heroes, and the creator should be Hayworks. If the title matches but the creator is different, use the direct link above to reach the right listing."
+      ],
+      "table": {
+        "caption": "Roll Your Heroes at a Glance",
+        "columns": [
+          "Topic",
+          "What you'll find"
+        ],
+        "rows": [
+          [
+            "Official Roblox Listing: Open the Game by Hayworks",
+            "Go directly to the Roll Your Heroes game page: https://www.roblox.com/games/116401445503772"
+          ],
+          [
+            "First Session: Roll Heroes, Build a Team, and Clear Stages",
+            "Start by rolling a few heroes, then build a lineup from what you get."
+          ],
+          [
+            "Fusion Adds Stars, Upgrades Improve Stats, and Prestige Opens Team Slots",
+            "Roll Your Heroes gives each progression feature a separate purpose."
+          ],
+          [
+            "Friend Play Can Boost Gold; the Hayworks Group Offers Luck and Potions",
+            "If you want to earn more gold in Roll Your Heroes, play with friends."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "first-session-roll-heroes-build-a-team-and-clear-stages",
+      "heading": "First Session: Roll Heroes, Build a Team, and Clear Stages",
+      "intro": "Start by rolling a few heroes, then build a lineup from what you get. The Roblox listing for Roll Your Heroes advertises more than 3,000 heroes, with roll rarities ranging from Common to Secret. It also highlights HUGE and TITANIC heroes as collectibles.",
+      "paragraphs": [
+        "Treat collecting and clearing stages as separate goals. If you’re after a particular hero, that gives you a reason to keep rolling. If you’re trying to make progress in your first session, put your current heroes to work rather than waiting for a Secret. How far the lineup gets in battle is a more useful starting point than the rarity of your latest roll."
+      ],
+      "bullets": [
+        "Roll for heroes and look at what you pulled before deciding whether to keep rolling or put together a lineup.",
+        "Build your first team from the heroes you have and take it into a stage. If you get stuck and have another hero available, try a lineup change and see whether it gets you further.",
+        "Keep clearing stages to fight bosses and explore different worlds. When you reach a boss, use the fight to see whether the lineup that got you there can carry you past it."
+      ]
+    },
+    {
+      "id": "fusion-adds-stars-upgrades-improve-stats-and-prestige-opens-team-slots",
+      "heading": "Fusion Adds Stars, Upgrades Improve Stats, and Prestige Opens Team Slots",
+      "intro": "Roll Your Heroes gives each progression feature a separate purpose. Use fusion when your goal is to increase a hero’s stars. Use upgrades when you want to improve luck, damage, or gold. Choose prestige when your priority is expanding the number of heroes your team can hold. These mechanics support different decisions, so the best option depends on the result you want from your next step.",
+      "paragraphs": [
+        "The Roblox description does not provide costs, fusion requirements, reset rules, or an optimal purchase order. Check the relevant in-game prompt before committing resources, then match the displayed effect to your current goal. The hero fusion guide covers star changes, while the upgrades guide explains the upgrade choices in greater detail. Players focused on team capacity can use the prestige guide for that progression path."
+      ],
+      "bullets": [
+        "Fusion is for increasing hero stars. Look here when improving a hero’s star level is the intended result.",
+        "Upgrades affect luck, damage, and gold. Review the specific stat before deciding whether an upgrade supports rolling, combat output, or currency gains.",
+        "Prestige unlocks more team slots. Select this path when carrying additional heroes matters more than directly improving luck, damage, or gold.",
+        "For a combat-focused decision, compare the damage effect in the upgrade options instead of choosing prestige, since prestige serves team capacity.",
+        "For a larger collection, consider how extra team slots could support the heroes you want to keep, while using fusion for star progression on eligible heroes."
+      ]
+    },
+    {
+      "id": "friend-play-can-boost-gold-the-hayworks-group-offers-luck-and-potions",
+      "heading": "Friend Play Can Boost Gold; the Hayworks Group Offers Luck and Potions",
+      "intro": "If you want to earn more gold in Roll Your Heroes, play with friends. The Roblox listing advertises up to 50% extra gold for playing together. Treat 50% as the maximum, not the amount to budget for every session.",
+      "paragraphs": [
+        "If luck is your priority, join the Hayworks group on Roblox. The listing ties a 1.1× luck multiplier and free potions to group membership rather than to playing with friends. The multiplier applies to your luck stat; it does not tell you the odds of rolling a particular hero."
+      ]
+    },
+    {
+      "id": "guide-directory-codes",
+      "eyebrow": "Guides & Wiki",
+      "heading": "Roll Your Heroes Codes & Rewards",
+      "intro": "Dedicated Roll Your Heroes Codes & Rewards pages for Roll Your Heroes players.",
+      "links": [
+        {
+          "label": "Roll Your Heroes Codes",
+          "slug": "codes",
+          "description": "Check Roll Your Heroes codes, listed rewards, and verification dates. Learn where to redeem codes, fix missing rewards, and find official code announcements."
+        }
+      ]
+    },
+    {
+      "id": "guide-directory-updates",
+      "eyebrow": "Guides & Wiki",
+      "heading": "Roll Your Heroes Updates & News",
+      "intro": "Dedicated Roll Your Heroes Updates & News pages for Roll Your Heroes players.",
+      "links": [
+        {
+          "label": "Roll Your Heroes Update",
+          "slug": "updates",
+          "description": "Find the latest Roll Your Heroes patch notes, release dates, and update history. Check official sources and see how Expeditions and Traits fit into progression."
+        }
+      ]
+    },
+    {
+      "id": "guide-directory-guides",
+      "eyebrow": "Guides & Wiki",
+      "heading": "Roll Your Heroes Guides",
+      "intro": "Every Roll Your Heroes Guides page, plus the full index for this topic.",
+      "links": [
+        {
+          "label": "Roll Your Heroes Beginner Guide",
+          "slug": "beginner-guide",
+          "description": "Learn how to play Roll Your Heroes, from your first rolls and team setup to early upgrades. See what to do next and when to explore Prestige and Expeditions."
+        },
+        {
+          "label": "Roll Your Heroes Expeditions",
+          "slug": "expedition",
+          "description": "Learn how to access Expeditions in Roll Your Heroes, choose heroes and Traits, manage dispatches, and claim rewards. Check what to know before using a skip."
+        },
+        {
+          "label": "Roll Your Heroes Prestige",
+          "slug": "prestige",
+          "description": "See what Prestige resets in Roll Your Heroes, how team slots fit into progression, and what to check before you reset. Follow a step-by-step rebuild plan."
+        },
+        {
+          "label": "Roll Your Heroes Progression",
+          "slug": "progression",
+          "description": "Plan Roll Your Heroes progression with a roadmap for Fusion, Luck, Damage, Gold, Prestige, and Expeditions. See what to prioritize when your progress stalls."
+        },
+        {
+          "label": "Roll Your Heroes Secret Heroes",
+          "slug": "secrets",
+          "description": "Learn how to roll for Secret heroes in Roll Your Heroes, read rarity labels, and check Luck sources. See what to consider before fusing or assigning a copy."
+        },
+        {
+          "label": "Roll Your Heroes Upgrades",
+          "slug": "upgrade",
+          "description": "Compare Luck, Damage, and Gold upgrades in Roll Your Heroes. Choose what to buy first and plan your spending around Fusion, Prestige, and Expedition goals."
+        },
+        {
+          "label": "Roll Your Heroes Hero Fusion",
+          "slug": "hero-fusion",
+          "description": "Learn how hero Fusion affects stars in Roll Your Heroes, what is known about eligible heroes, and what to check before fusing. See when Fusion fits your plan."
+        },
+        {
+          "label": "Roll Your Heroes Luck Upgrades",
+          "slug": "luck-upgrade",
+          "description": "Compare free and paid Luck sources in Roll Your Heroes, from the upgrade track and Roblox group bonus to gamepasses. Learn how to verify boosts before rolling."
+        },
+        {
+          "label": "All Roll Your Heroes Guides",
+          "slug": "guides",
+          "description": "Index of every Roll Your Heroes Guides page."
+        }
+      ]
+    },
+    {
+      "id": "guide-directory-lists",
+      "eyebrow": "Guides & Wiki",
+      "heading": "Roll Your Heroes Tier Lists & Rankings",
+      "intro": "Dedicated Roll Your Heroes Tier Lists & Rankings pages for Roll Your Heroes players.",
+      "links": [
+        {
+          "label": "Roll Your Heroes Tier List",
+          "slug": "tier-list",
+          "description": "Use the Roll Your Heroes tier list to compare combat picks, read rarity and star labels, and build a team. See how rankings were made and when to swap heroes."
+        }
+      ]
+    },
+    {
+      "id": "guide-directory-database",
+      "eyebrow": "Guides & Wiki",
+      "heading": "Roll Your Heroes Database",
+      "intro": "Dedicated Roll Your Heroes Database pages for Roll Your Heroes players.",
+      "links": [
+        {
+          "label": "Roll Your Heroes Gamepasses",
+          "slug": "gamepasses",
+          "description": "Compare Roll Your Heroes gamepasses by verified Robux price, benefit, and playstyle. Learn where to buy them, what to check first, and how to confirm ownership."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can I find the official Roll Your Heroes game on Roblox?",
+      "answer": "Use the Roblox experience page and look for Hayworks in the creator line. If you found the game through a search result or a guide, use the creator name as a cross-check before you launch. The guide itself isn’t the place you join the experience."
+    },
+    {
+      "question": "Where can I check for working Roll Your Heroes codes?",
+      "answer": "Destructoid’s codes guide is a place to look for reported codes. Treat any entry you find there as a candidate rather than a guaranteed reward. If you try a code, use the game’s redemption result to tell whether it worked for you."
+    },
+    {
+      "question": "Which upgrades should I look at first as a new player?",
+      "answer": "Start with the outcome you want. Look at damage upgrades if your focus is combat, luck upgrades if you want to improve luck, or gold upgrades if gold is your priority. If the problem is that you need room for another hero, look at prestige instead."
+    }
+  ],
+  "screenshots": [],
+  "sources": [
+    {
+      "url": "https://www.roblox.com/games/116401445503772",
+      "title": "[🎲] Roll Your Heroes",
+      "sourceType": "official"
+    },
+    {
+      "url": "https://rollyourheroes.wiki/",
+      "title": "Roll Your Heroes Wiki — Heroes &amp; Progression",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://roll-your-heroes.wiki/",
+      "title": "Roll Your Heroes Wiki - Codes, Heroes &amp; Stats",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://www.destructoid.com/roll-your-heroes-codes",
+      "title": "Roll Your Heroes codes (November 2026)",
+      "sourceType": "guide"
+    }
+  ],
+  "lastReviewed": "2026-11-27"
+}
